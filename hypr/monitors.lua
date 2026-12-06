@@ -1,0 +1,19 @@
+-- Optional per-output monitor layout.
+-- Edit these blocks for your own screens, then keep the file loaded from
+-- hyprland.lua (pcall(dofile, .../monitors.lua)).
+--
+-- Example:
+--
+-- hl.monitor({
+--     output   = "eDP-1",
+--     mode     = "1920x1080@60",
+--     position = "0x0",
+--     scale    = 1,
+-- })
+--
+-- hl.monitor({
+--     output   = "HDMI-A-1",
+--     mode     = "preferred",
+--     position = "1920x0",
+--     scale    = 1,
+-- })
